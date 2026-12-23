@@ -14,7 +14,7 @@ loginForm.addEventListener("submit", async function(event) {
 
     try {
         const response = await fetch(
-            "http://localhost:5000/api/admin/login",
+            "https://internship-application-portal-2.onrender.com/api/admin/login",
             {
                 method: "POST",
                 headers: {
